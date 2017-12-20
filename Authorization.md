@@ -2,7 +2,7 @@
 Please request `client_id` and `client_secret` from FL App Dev team.
 
 #### Get Access Token
-**POST** `https://forms-api.familylife.com/oauth2/token/`
+`GET https://forms-api.familylife.com/oauth2/token/`
 
 #### Response
 ```json
