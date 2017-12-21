@@ -1,5 +1,5 @@
 ## Newnames
-The endpoint to process newname form entries. Each request input data will be validate, request will return `400` status code for one or more validation errors (see Error Response below).
+The endpoint to process newname form entries. Each request input data will be validated, the request will return `400` status code for one or more validation errors (see Error Response below).
 
 ### Request
 `POST https://forms-api.familylife.com/v1/newnames`
