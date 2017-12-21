@@ -111,6 +111,9 @@ Status: 400 Bad Request
         ],
         "campaigns[0].campaignCode": [
             "Campaign code is required"
+        ],
+        "campaigns[0].status": [
+            "Invalid campaign status"
         ]
     }
 }
