@@ -6,14 +6,14 @@ The access token is valid for 7 days and must be supplied with every request thr
 `POST https://forms-api.familylife.com/oauth2/token/`
 #### Request Body
 ```
-grant_type=client_credentials&client_id=024gdg324&client_secret=153640435232364645
+grant_type=client_credentials&client_id=exampleclientid&client_secret=exampleclientsecret
 ```
 
 ### Response
 ```json
 Status: 200 OK
 {
-    "access_token": "agsTGGshdh47474532ghdfhdfh",
+    "access_token": "newgeneratedtokenvalue",
     "token_type": "bearer",
     "expires_in": 604799
 }
