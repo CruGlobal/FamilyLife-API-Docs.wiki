@@ -72,7 +72,7 @@ Submit newname form entries.
     }
 }
 ```
-#### Error Responses
+#### Error Response
 ```json
 {
     "message": "The request contains validation errors.",
