@@ -39,6 +39,7 @@ Data from **newname** web forms needs to be posted here. Each request input data
 
 ### Response
 ```json
+Status: 201 Created
 {
     "id": "a5cd9020-58a9-47d6-8028-32817cbf36ab",
     "constituentId": "009F000008CJKvQAO",
@@ -74,7 +75,7 @@ Data from **newname** web forms needs to be posted here. Each request input data
 ```
 #### Error Response
 ```json
-400 Bad Request
+Status: 400 Bad Request
 {
     "message": "The request contains validation errors.",
     "errors": {
