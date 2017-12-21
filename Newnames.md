@@ -72,3 +72,26 @@ Submit newname form entries.
     }
 }
 ```
+#### Error Response
+```json
+{
+    "message": "The request contains validation errors.",
+    "errors": {
+        "firstName": [
+            "First name is required"
+        ],
+        "lastName": [
+            "Last name is required"
+        ],
+        "email": [
+            "Email address is required"
+        ],
+        "postalCode": [
+            "Postal code is required"
+        ],
+        "country": [
+            "Country is required"
+        ]
+    }
+}
+```
