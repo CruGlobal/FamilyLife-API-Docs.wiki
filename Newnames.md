@@ -4,6 +4,17 @@ The endpoint to process newname form entries. Each request input data will be va
 ### Request
 `POST https://forms-api.familylife.com/v1/newnames`
 #### Request Body Fields
+Field | Type | Description
+---- |:----:| -----------
+firstName | String | required field
+lastName | String | required field
+email| String | required field and must be valid email address
+emailOptInDate | Timestamp | form opt in date if constituent opted in
+gender | String | must be `Male` or `Female`
+state | String | must be two-letter state code for United States
+postalCode | String | required field and must be valid postal code format for United States
+country | String | required field and must be valid country name
+phoneType | String | must be `Mobile`, `Home`, `Work` or `Other`
 #### Request Body
 ```json
 {
