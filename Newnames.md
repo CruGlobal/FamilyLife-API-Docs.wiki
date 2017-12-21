@@ -1,5 +1,5 @@
 ## Newnames
-Submit newname form entries.
+Data from **newname** web forms needs to be posted here. Each request input data will be validate (see Error Response below), 
 
 ### Request
 `POST https://forms-api.familylife.com/v1/newnames`
@@ -74,6 +74,7 @@ Submit newname form entries.
 ```
 #### Error Response
 ```json
+400 Bad Request
 {
     "message": "The request contains validation errors.",
     "errors": {
