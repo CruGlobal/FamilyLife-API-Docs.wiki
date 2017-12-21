@@ -11,6 +11,7 @@ grant_type=client_credentials&client_id=024gdg324&client_secret=1536404352323646
 
 ### Response
 ```json
+Status: 200 OK
 {
     "access_token": "agsTGGshdh47474532ghdfhdfh",
     "token_type": "bearer",
