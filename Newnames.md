@@ -98,7 +98,7 @@ Submit newname form entries.
             "Invalid country"
         ],
         "campaigns[0].campaignCode": [
-            "Campaign Code is required"
+            "Campaign code is required"
         ]
     }
 }
