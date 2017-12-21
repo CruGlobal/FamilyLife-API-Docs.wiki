@@ -16,7 +16,7 @@ postalCode | String | required field and must be valid postal code format for Un
 country | String | required field and must be valid country name
 phoneNumber | String | must be valid phone number
 phoneType | String | must be `Mobile`, `Home`, `Work` or `Other`
-campaigns | Object[] | array of campaigns associate with the form entry, this is not required 
+campaigns | Object[] | array of campaigns associated with the form entry, this is not required 
 campaign.campaignCode | String | valid FL campaign code
 campaign.status | String | must be `Added`, `Sent` or `Responded`
 campaign.notes | String | generic text field to capture any additional data
