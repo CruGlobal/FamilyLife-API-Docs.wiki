@@ -4,7 +4,7 @@ The access token is valid for 7 days and must be supplied with every request thr
 
 ### Request
 `POST https://forms-api.familylife.com/oauth2/token/`
-#### Body
+#### Request Body
 ```
 grant_type=client_credentials&client_id=024gdg324&client_secret=153640435232364645
 ```
