@@ -19,6 +19,7 @@ phoneType | String | must be `Mobile`, `Home`, `Work` or `Other`
 campaigns | Object[] | array of campaigns associate with the form entry, this is not required 
 campaign.campaignCode | String | valid FL campaign code
 campaign.status | String | must be `Added`, `Sent` or `Responded`
+campaign.notes | String | generic text field to capture any additional data
 emailSubscriptions | Object | email subscriptions associated with the form entry, this is not required
 #### Request Body
 ```json
