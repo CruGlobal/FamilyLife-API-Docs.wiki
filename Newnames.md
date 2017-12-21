@@ -84,13 +84,21 @@ Submit newname form entries.
             "Last name is required"
         ],
         "email": [
-            "Email address is required"
+            "Email address is required",
+            "Invalid email address"
+        ],
+        "gender": [
+            "Invalid gender"
         ],
         "postalCode": [
             "Postal code is required"
         ],
         "country": [
-            "Country is required"
+            "Country is required",
+            "Invalid country"
+        ],
+        "campaigns[0].campaignCode": [
+            "Campaign Code is required"
         ]
     }
 }
