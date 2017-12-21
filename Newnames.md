@@ -90,12 +90,22 @@ Submit newname form entries.
         "gender": [
             "Invalid gender"
         ],
+        "state": [
+            "Invalid state for United States"
+        ],
         "postalCode": [
-            "Postal code is required"
+            "Postal code is required",
+            "Invalid postal code for United States"
         ],
         "country": [
             "Country is required",
             "Invalid country"
+        ],
+        "phoneNumber": [
+            "Invalid phone number"
+        ],
+        "phoneType": [
+            "Invalid phone type"
         ],
         "campaigns[0].campaignCode": [
             "Campaign code is required"
