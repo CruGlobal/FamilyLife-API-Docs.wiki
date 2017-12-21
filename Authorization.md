@@ -1,6 +1,7 @@
 ## Get Access Token
-Client credentials (client_id and client_secret) can be requested from FL App Dev team.  
-An access token is valid for 7 days.
+Client credentials (client_id and client_secret) can be requested from FamilyLife App Dev team.  
+The access token is valid for 7 days and must be supplied with every request through an Authorization header  
+`Authorization: Bearer agsTGGshdh47474532ghdfhdfh`
 
 ### Request
 `POST https://forms-api.familylife.com/oauth2/token/`
