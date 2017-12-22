@@ -9,13 +9,13 @@ Field | Type | Description
 firstName | String | required field
 lastName | String | required field
 email| String | required field and must be valid email address
-emailOptInDate | DateTime | email opt in date if constituent opted in
-gender | String | must be `Male` or `Female`
-state | String | must be two-letter state code for United States
+emailOptInDate | DateTime | need to set email opt in date [Date.now()] if constituent opted in, otherwise can be null
+gender | String | must be `Male` or `Female`, this is not required
+state | String | must be two-letter state code for United States, this is not required
 postalCode | String | required field and must be valid postal code format for United States
 country | String | required field and must be valid country name
-phoneNumber | String | must be valid phone number
-phoneType | String | must be `Mobile`, `Home`, `Work` or `Other`
+phoneNumber | String | must be valid phone number, this is not required
+phoneType | String | must be `Mobile`, `Home`, `Work` or `Other`, required if phoneNumber value is set 
 campaigns | Object[] | array of campaigns associated with the form entry, this is not required 
 campaign.campaignCode | String | valid FL campaign code
 campaign.status | String | must be `Added`, `Sent` or `Responded`
