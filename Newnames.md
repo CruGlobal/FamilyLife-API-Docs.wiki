@@ -9,7 +9,7 @@ Field | Type | Description
 firstName | String | required field
 lastName | String | required field
 email| String | required field and must be valid email address
-emailOptInDate | DateTime | need to set email opt in date [Date.now()] if constituent opted in, otherwise can be null
+emailOptInDate | DateTime | need to set email opt in date `Date.now()` if constituent opted in, otherwise can be null
 gender | String | must be `Male` or `Female`, this is not required
 state | String | must be two-letter state code for United States, this is not required
 postalCode | String | required field and must be valid postal code format for United States
