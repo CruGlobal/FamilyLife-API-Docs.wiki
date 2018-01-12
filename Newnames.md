@@ -10,17 +10,17 @@ firstName | String | required field
 lastName | String | required field
 email| String | required field and must be valid email address
 emailOptInDate | DateTime | need to set email opt in date `Date.now()` if constituent opted in, otherwise can be null
-gender | String | must be `Male` or `Female`, this is not required
-state | String | must be two-letter state code for United States, this is not required
+gender | String | must be `Male` or `Female`, this field is not required
+state | String | must be two-letter state code for United States, this field is not required
 postalCode | String | required field and must be valid postal code format for United States
 country | String | required field and must be valid country name
-phoneNumber | String | must be valid phone number, this is not required
-phoneType | String | must be `Mobile`, `Home`, `Work` or `Other`, required if phoneNumber value is set 
-campaigns | Object[] | array of campaigns associated with the form entry, this is not required 
+phoneNumber | String | must be valid phone number, this field is not required
+phoneType | String | must be `Mobile`, `Home`, `Work` or `Other`, required field if phoneNumber value is set 
+campaigns | Object[] | array of campaigns associated with the form entry, this field is not required 
 campaign.campaignCode | String | valid FL campaign code
 campaign.status | String | must be `Added`, `Sent` or `Responded`
 campaign.notes | String | generic text field to capture any additional data
-emailSubscriptions | Object | object that contains email subscriptions associated with the form entry, this is not required
+emailSubscriptions | Object | object that contains email subscriptions associated with the form entry, this field is not required
 #### Request Body
 ```json
 {
