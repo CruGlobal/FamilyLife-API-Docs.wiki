@@ -17,9 +17,9 @@ country | String | required field and must be valid country name
 phoneNumber | String | must be valid phone number, this field is not required
 phoneType | String | must be `Mobile`, `Home`, `Work` or `Other`, required field if phoneNumber value is set 
 campaigns | Object[] | array of campaigns associated with the form entry, this field is not required 
-campaign.campaignCode | String | valid FL campaign code
-campaign.status | String | must be `Added`, `Sent` or `Responded`
-campaign.notes | String | generic text field to capture any additional data
+campaign.campaignCode | String | valid FL campaign code, this field is required on `campaign` object
+campaign.status | String | must be `Added`, `Sent` or `Responded`, if value is not provided the default value is `Added`
+campaign.notes | String | generic text field to capture any additional data, this field is not required on `campaign` object
 emailSubscriptions | Object | object that contains email subscriptions associated with the form entry, this field is not required
 #### Request Body
 ```json
