@@ -1,6 +1,6 @@
 ## Authorization
 The access token is valid for 12 hours and must be supplied with every request through an Authorization header.  
-`Authorization: Bearer {access_token}`
+`Authorization: Bearer {access token}`
 
 ## Get Access Token (The Key SSO)
 
