@@ -1,4 +1,4 @@
-#### [Authorization](Authorization)
+#### [Authorization](AOP API Authorization)
 #### [Accounts](Accounts)
 #### Base URLs
 <p>https://aop-api.familylife.com/v1/ (not available yet)<p> 
