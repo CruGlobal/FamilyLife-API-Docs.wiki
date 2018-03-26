@@ -29,6 +29,7 @@ Status: 200 OK
 
 #### Error Response
 ```json
+Status: 400 Bad Request
 {
     "message": "{error message}"
 }
