@@ -5,4 +5,4 @@
 * [[Newnames]]
 
 ### Art of Parenting API
-* [Version 1.0](version1)
+* [Version 1.0](Art-of-Parenting-API-v1.0)
