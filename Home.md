@@ -5,7 +5,7 @@
 * [[Newnames]]
 
 ### Art of Parenting API v1.0
-* [version 1.0](version1)
+* [Version 1.0](version1)
 * [Authorization](Authorization)
 * [Accounts](Accounts)
 
