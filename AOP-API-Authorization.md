@@ -10,7 +10,7 @@ The access token is valid for 12 hours and must be supplied with every request t
 #### Request Body
 ```json
 {
-    "casServiceTicket": "ST-1iSys33sa70bur101"
+    "casServiceTicket": "{cas service ticket}"
 }
 ```
 
