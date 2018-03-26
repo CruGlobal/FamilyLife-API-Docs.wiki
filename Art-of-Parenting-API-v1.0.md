@@ -1,2 +1,2 @@
-* [Authorization](Authorization)
+### [Authorization](Authorization)
 * [Accounts](Accounts)
