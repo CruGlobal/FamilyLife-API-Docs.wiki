@@ -1,4 +1,4 @@
-## FamilyLife API Documentation
+# FamilyLife API Documentation
 
 #### Forms API v1.0
 * [[Authorization]]
