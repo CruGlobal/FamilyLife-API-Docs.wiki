@@ -5,4 +5,4 @@ The access token is valid for 12 hours and must be supplied with every request t
 ## Get Access Token (The Key SSO)
 
 ### Request
-`POST https://aop-api.familylife.com/cas/token/`
+`POST /cas/token/`
