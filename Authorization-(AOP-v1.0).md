@@ -18,7 +18,7 @@ The access token is valid for 12 hours and must be supplied with every request t
 ```json
 Status: 200 OK
 {
-    "token": "{generated access_token}",
+    "token": "{generated access token}",
     "expiration": "2018-12-31T00:00:00Z",
     "userId": 999,
     "isNewUser": true,
