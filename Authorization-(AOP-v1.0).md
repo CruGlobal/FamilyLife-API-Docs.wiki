@@ -25,6 +25,14 @@ Status: 200 OK
     "ssoGuid": "08ab7cb3-b1d0-44b2-94c8-f11136b4vc8c"
 }
 ```
+#### Successful Response Object
+Field | Type | Description
+---- |:----:| -----------
+token | String | required field
+expiration | DateTime | required field
+userId | Int64 | required field
+isNewUser | Boolean | required field
+ssoGuid | Guid | required field
 
 #### Error Response
 ```json
