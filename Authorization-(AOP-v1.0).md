@@ -28,11 +28,11 @@ Status: 200 OK
 #### Successful Response Object
 Field | Type | Description
 ---- |:----:| -----------
-token | String | required field
-expiration | DateTime | required field
-userId | Int64 | required field
-isNewUser | Boolean | required field
-ssoGuid | Guid | required field
+token | String | AOP API access token value
+expiration | DateTime | access token expiration date and time
+userId | Int64 | AOP API user Id value
+isNewUser | Boolean | Indication if the user was imported from the Key SSO or if existing AOP API user
+ssoGuid | Guid | the Key SSO system guid/Id
 
 #### Error Response
 ```json
