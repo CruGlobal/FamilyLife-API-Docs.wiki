@@ -29,7 +29,7 @@ Status: 200 OK
 Field | Type | Description
 ---- |:----:| -----------
 token | String | AOP API access token value
-expiration | DateTime | Access token expiration date and time
+expiration | DateTime | Access token expiration date and time (UTC)
 userId | Int64 | AOP API user Id value
 isNewUser | Boolean | Indication if the user was imported from the Key SSO or if existing AOP API user. **Important -** when return value is `true`, user account needs to be updated with complete information. Only email, first name and last name are imported from the Key SSO. 
 ssoGuid | Guid | The Key SSO system guid/Id
