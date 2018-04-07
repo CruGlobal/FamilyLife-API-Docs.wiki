@@ -1,6 +1,6 @@
 ## Get Account
 ### Request
-`POST /accounts/{}`
+`POST /accounts/{userId}`
 
 ### Response
 
