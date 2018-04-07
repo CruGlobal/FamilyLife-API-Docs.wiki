@@ -38,4 +38,16 @@ Status: 200 OK
 ### Request
 `PUT /accounts/{userId}`
 
+#### Request Body
+```json
+{
+    "firstName": "Bob",
+    "lastName": "Smith",
+    "emailAddress": "smith@familylife.com",
+    "postalCode": "72116",
+    "country": "US",
+    "preferredLanguage": "English"
+}
+```
+
 ### Response
