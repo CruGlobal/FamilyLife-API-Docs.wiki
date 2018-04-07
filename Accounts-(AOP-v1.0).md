@@ -51,3 +51,11 @@ Status: 200 OK
 ```
 
 ### Response
+```json
+Status: 200 OK
+{
+    "id": 7,
+    "firstName": "Bob",
+    ...
+}
+```
