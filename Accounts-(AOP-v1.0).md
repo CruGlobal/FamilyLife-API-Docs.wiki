@@ -1,7 +1,11 @@
 ## Get Account
 ### Request
-`POST /accounts/{userId}`
+`GET /accounts/{userId}`
 
 ### Response
 
 ## Update Account
+### Request
+`PUT /accounts/{userId}`
+
+### Response
