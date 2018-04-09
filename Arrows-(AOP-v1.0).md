@@ -98,8 +98,7 @@ Status: 200 OK
 ```json
 {
     "childName": "My son",
-    "birthMonth": 12,
-    "birthYear": 2014,
+    "arrowCompletedAt": "2018-04-09T12:32:00"
 }
 ```
 
@@ -112,8 +111,8 @@ Status: 200 OK
     "childName": "My son",
     "birthMonth": 12,
     "birthYear": 2014,
-    "arrowCompletedAt": null,
+    "arrowCompletedAt": "2018-04-09T12:32:00",
     "createdAt": "2018-03-30T12:31:13",
-    "updatedAt": "2018-04-09T04:32:45"
+    "updatedAt": "2018-04-09T12:32:00"
 }
 ```
