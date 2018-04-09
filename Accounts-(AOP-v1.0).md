@@ -7,19 +7,19 @@ lastName | String | Required field
 emailAddress | String | Required field and must be valid email address
 postalCode | String | Required field and must be valid postal code format for US and CA
 country | String | Required field and must be valid country iso alpha-2 code
-preferredLanguage | String  | The Key SSO system guid/Id
+preferredLanguage | String  | Required field and valid values are: `English`, `Spanish` and `Chinese`
 isDigitalExperienceUser | Boolean |
 isGroupParticipant | Boolean |
-isGroupLeader| Boolean |
-leaderAccessCode | String |
-maritalStatus | String |
+isGroupLeader| Boolean | This can be set to providing a valid leader access code 
+leaderAccessCode | String | User input for leader access code 
+maritalStatus | String | Valid values are: `Married`, `Widowed`, `Remarried`, `Never Married` and `Previously Married`
 anniversaryDate | DateTime |
 knowsJesusPersonally | Boolean |
 hasChildren | Boolean |
 numberOfChildren | Int32 |
 isSingleParent | Boolean |
 hasStepChildren | Boolean |
-churchInvolvement | String |
+churchInvolvement | String | Valid values are: `Do Not Attend Church`, `Occasionally Attend Church`, `Regularly Attend Church`, `Small Group Involvement`, `Lay Leader`, `Church Leader`
 hasInvitedSomebody | Boolean |
 ssoGuid | Guid | The Key SSO system guid/Id
 createdAt | DateTime | Record creation date (UTC)
