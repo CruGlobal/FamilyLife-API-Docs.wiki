@@ -2,7 +2,7 @@
 Field | Type | Description
 ---- |:----:| -----------
 id | integer | AOP user session Id
-userId | integer | AOP API user Id
+userId | integer | AOP user Id
 sessionNumber | integer | AOP session number 
 
 ## Get User Sessions
