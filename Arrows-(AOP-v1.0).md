@@ -43,3 +43,20 @@ Status: 200 OK
     }
 }
 ```
+
+## Get Arrow
+### Request
+`GET /accounts/{userId}/arrows/{arrowId}`
+### Response
+```json
+Status: 200 OK
+{
+    "id": 1,
+    "userId": 1,
+    "childName": "Jonny",
+    "birthMonth": null,
+    "birthYear": null,
+    "arrowCompletedAt": null,
+    "createdAt": "2018-03-30T12:31:13",
+    "updatedAt": "2018-04-09T04:32:45"
+}
