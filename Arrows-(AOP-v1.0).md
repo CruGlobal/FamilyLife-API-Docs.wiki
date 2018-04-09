@@ -116,3 +116,12 @@ Status: 200 OK
     "updatedAt": "2018-04-09T12:32:00"
 }
 ```
+
+## Delete Arrow
+### Request
+`DELETE /accounts/{userId}/arrows/{arrowId}`
+
+### Response
+```json
+Status: 200 OK
+```
