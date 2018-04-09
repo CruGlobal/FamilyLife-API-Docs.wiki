@@ -1,13 +1,17 @@
 ## Fields
 Field | Type | Description
 ---- |:----:| -----------
-id | Int64 | AOP user session Id
-userId | Int64 | AOP API user Id
-sessionNumber | Int32 | AOP session number 
+id | integer | AOP user session Id
+userId | integer | AOP API user Id
+sessionNumber | integer | AOP session number 
 
 ## Get User Sessions
 ### Request
 `GET /accounts/{userId}/sessions/`
+#### Query Parameters
+Name | Type | Description
+---- |:----:| -----------
+sessionNumber | integer | Filter user sessions using AOP session number
 
 ### Response
 ```json
