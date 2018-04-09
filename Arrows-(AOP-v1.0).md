@@ -64,7 +64,7 @@ Status: 200 OK
 
 ## Create Arrow
 ### Request
-`GET /accounts/{userId}/arrows/`
+`POST /accounts/{userId}/arrows/`
 ### Request Body
 
 ### Response
