@@ -36,7 +36,7 @@ ssoGuid | Guid | The Key SSO system guid/Id
 
 #### Error Response
 ```json
-Status: 400 Bad Request
+Status: 403 Unauthorized
 {
     "message": "{error message}"
 }
