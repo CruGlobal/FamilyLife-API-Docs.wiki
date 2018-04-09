@@ -1,9 +1,9 @@
 ## Fields
 Field | Type | Description
 ---- |:----:| -----------
-id | integer | AOP user session Id
-userId | integer | AOP user Id
-sessionNumber | integer | AOP session number 
+id | Integer | AOP user session Id
+userId | Integer | AOP user Id
+sessionNumber | Integer | AOP session number 
 
 ## Get User Sessions
 ### Request
@@ -11,7 +11,9 @@ sessionNumber | integer | AOP session number
 #### Query Parameters
 Name | Type | Description
 ---- |:----:| -----------
-sessionNumber | integer | Filter user sessions using AOP session number
+sessionNumber | Integer | Filter user sessions using AOP session number
+pageSize | Integer | Pagination page size (default is 10)
+page | Integer | Pagination page number
 
 ### Response
 ```json
