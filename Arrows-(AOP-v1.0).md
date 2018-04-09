@@ -1,0 +1,45 @@
+## Fields
+Field | Type | Description
+---- |:----:| -----------
+id | Integer | Child arrow Id
+userId | String | AOP user Id
+childName| String | Required field
+birthMonth | Integer |
+birthYear | Integer |
+arrowCompletedAt | Boolean | Digital arrow completion date (UTC)
+createdAt | DateTime | Record creation date (UTC)
+updatedAt | DateTime | Record last update date (UTC)
+
+## Get Arrows
+### Request
+`GET /accounts/{userId}/arrows/`
+#### Query Parameters
+Name | Type | Description
+---- |:----:| -----------
+pageSize | Integer | Pagination page size (default is 10)
+page | Integer | Pagination page number
+
+### Response
+```json
+Status: 200 OK
+{
+    "data": [
+        {
+            "id": 1,
+            "userId": 1,
+            "childName": "Jonny",
+            "birthMonth": null,
+            "birthYear": null,
+            "arrowCompletedAt": null,
+            "createdAt": "2018-03-30T12:31:13",
+            "updatedAt": "2018-04-09T04:32:45"
+        }
+    ],
+    "pagination": {
+        "currentPage": 1,
+        "pageSize": 10,
+        "totalPages": 1,
+        "totalCount": 1
+    }
+}
+```
