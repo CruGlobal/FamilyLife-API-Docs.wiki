@@ -1,7 +1,7 @@
 ## Fields
 Field | Type | Description
 ---- |:----:| -----------
-id| Int64 | AOP API user Id
+id| Int64 | AOP user Id
 firstName | String | Required field
 lastName | String | Required field
 emailAddress | String | Required field and must be valid email address (can't be updated)
