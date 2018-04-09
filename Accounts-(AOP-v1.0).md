@@ -6,7 +6,7 @@ firstName | String | Required field
 lastName | String | Required field
 emailAddress | String | Required field and must be valid email address
 postalCode | String | Required field and must be valid postal code format for US and CA
-country | String | Required field and must be valid country iso alpha-2 code
+country | String | Required field and must be valid country code (iso alpha-2)
 preferredLanguage | String  | Required field and valid values are: `English`, `Spanish` and `Chinese`
 isDigitalExperienceUser | Boolean |
 isGroupParticipant | Boolean |
