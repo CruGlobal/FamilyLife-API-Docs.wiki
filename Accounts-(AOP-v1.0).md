@@ -1,3 +1,30 @@
+## Fields
+Field | Type | Description
+---- |:----:| -----------
+id| Int64 | AOP API user Id
+firstName | String | Required field
+lastName | String | Required field
+emailAddress | String | Required field and must be valid email address
+postalCode | String | Required field and must be valid postal code format for US and CA
+country | String | Required field and must be valid country iso alpha-2 code
+preferredLanguage | String  | The Key SSO system guid/Id
+isDigitalExperienceUser | Boolean |
+isGroupParticipant | Boolean |
+isGroupLeader| Boolean |
+leaderAccessCode | String |
+maritalStatus | String |
+anniversaryDate | DateTime |
+knowsJesusPersonally | Boolean |
+hasChildren | Boolean |
+numberOfChildren | Int32 |
+isSingleParent | Boolean |
+hasStepChildren | Boolean |
+churchInvolvement | String |
+hasInvitedSomebody | Boolean |
+ssoGuid | Guid | The Key SSO system guid/Id
+createdAt | DateTime | Record creation date (UTC)
+updatedAt | DateTime | Record last update date (UTC)
+
 ## Get Account
 ### Request
 `GET /accounts/{userId}`
