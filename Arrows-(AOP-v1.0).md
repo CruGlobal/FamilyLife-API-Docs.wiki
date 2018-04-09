@@ -79,6 +79,34 @@ Status: 200 OK
 ```json
 Status: 200 OK
 {
+    "id": 11,
+    "userId": 1,
+    "childName": "My son",
+    "birthMonth": 12,
+    "birthYear": 2014,
+    "arrowCompletedAt": null,
+    "createdAt": "2018-03-30T12:31:13",
+    "updatedAt": "2018-04-09T04:32:45"
+}
+```
+
+## Update Arrow
+### Request
+`PUT /accounts/{userId}/arrows/{arrowId}`
+
+#### Request Body
+```json
+{
+    "childName": "My son",
+    "birthMonth": 12,
+    "birthYear": 2014,
+}
+```
+
+### Response
+```json
+Status: 200 OK
+{
     "id": 1,
     "userId": 1,
     "childName": "My son",
