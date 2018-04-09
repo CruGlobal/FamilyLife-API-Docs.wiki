@@ -1,7 +1,7 @@
 ## Fields
 Field | Type | Description
 ---- |:----:| -----------
-id| Int64 | AOP user Id
+id| Integer | AOP user Id
 firstName | String | Required field
 lastName | String | Required field
 emailAddress | String | Required field and must be valid email address (can't be updated)
@@ -16,7 +16,7 @@ maritalStatus | String | Valid values are: `Married`, `Widowed`, `Remarried`, `N
 anniversaryDate | DateTime |
 knowsJesusPersonally | Boolean |
 hasChildren | Boolean |
-numberOfChildren | Int32 |
+numberOfChildren | Integer |
 isSingleParent | Boolean |
 hasStepChildren | Boolean |
 churchInvolvement | String | Valid values are: `Do Not Attend Church`, `Occasionally Attend Church`, `Regularly Attend Church`, `Small Group Involvement`, `Lay Leader`, `Church Leader`
