@@ -22,7 +22,7 @@ hasStepChildren | Boolean |
 churchInvolvement | String | Valid values are: `Do Not Attend Church`, `Occasionally Attend Church`, `Regularly Attend Church`, `Small Group Involvement`, `Lay Leader`, `Church Leader`
 hasInvitedSomebody | Boolean |
 ssoGuid | Guid | The Key SSO system guid/Id (can't be updated)
-lastLoginAt | DateTime | User last login date
+lastLoginAt | DateTime | User last login date (UTC)
 createdAt | DateTime | Record creation date (UTC)
 updatedAt | DateTime | Record last update date (UTC)
 
