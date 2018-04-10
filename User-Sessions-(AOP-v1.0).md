@@ -1,7 +1,7 @@
 ## Fields
 Field | Type | Description
 ---- |:----:| -----------
-id | Integer | AOP user session Id
+id | Integer | AOP user session Id (**Important** - sessionId and sessionNumber are not the same thing)
 userId | Integer | AOP user Id
 sessionNumber | Integer | AOP session number 
 
@@ -11,7 +11,7 @@ sessionNumber | Integer | AOP session number
 #### Query Parameters
 Name | Type | Description
 ---- |:----:| -----------
-sessionNumber | Integer | Filter user sessions using AOP session number
+sessionNumber | Integer | Filter user sessions using AOP session number 
 pageSize | Integer | Pagination page size (default is 10)
 page | Integer | Pagination page number
 
