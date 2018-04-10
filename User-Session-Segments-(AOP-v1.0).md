@@ -14,7 +14,7 @@ childSpecificAnswers | Array | Array with child specific answers, can be set for
 &nbsp;&nbsp;&nbsp;&nbsp; *id* | Integer | Answer record Id
 &nbsp;&nbsp;&nbsp;&nbsp; *arrowId*| Integer | Valid child arrow Id value
 &nbsp;&nbsp;&nbsp;&nbsp; *questionCode* | String | Required value, valid question code format:<br/> Arrow project segment questions - `A.0.0`<br/> *Refer to AOP Requirements document for actual numbering*
-&nbsp;&nbsp;&nbsp;&nbsp; *isUsedForDigitalArrow* | Boolean | Flag to specify whether the answer is used for contract child digital arrow 
+&nbsp;&nbsp;&nbsp;&nbsp; *isUsedForDigitalArrow* | Boolean | Flag to specify whether the answer is used to construct child digital arrow 
 &nbsp;&nbsp;&nbsp;&nbsp; *dataType* | String | Valid values are: `String`, `Boolean`, `Number`, `Array` or `Object`
 &nbsp;&nbsp;&nbsp;&nbsp; *answer* | Dymanic | Dynamic field that will accept valid String, Boolean, Number, JSON Array and JSON Object
 updatedAt | DateTime | Record last update date (UTC)
