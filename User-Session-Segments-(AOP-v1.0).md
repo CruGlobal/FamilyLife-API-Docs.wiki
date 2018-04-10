@@ -70,6 +70,32 @@ Status: 200 OK
 ```json
 Status: 200 OK
 {
+    "id": 201,
+    "sessionId": 101,
+    "segmentNumber": 1,
+    "segmentType": "Take Aim",
+    "generalAnswers": [
+        {
+            "id": 301,
+            "questionCode": "S.1.1.1",
+            "dataType": "String",
+            "answer": "Married"
+        },
+        {
+            "id": 302,
+            "questionCode": "S.1.1.2",
+            "dataType": "Boolean",
+            "answer": true
+        },
+        {
+            "id": 303,
+            "questionCode": "S.1.1.3",
+            "dataType": "Number",
+            "answer": 8
+        }
+    ],
+    "childSpecificAnswers": [],
+    "updatedAt": "2018-04-04T15:46:56.153712"
 }
 ```
 
