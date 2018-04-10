@@ -33,6 +33,32 @@ page | Integer | Pagination page number
 ```json
 Status: 200 OK
 {
+    "data": [
+        {
+            "id": 201,
+            "sessionId": 101,
+            "segmentNumber": 1,
+            "segmentType": "Take Aim",
+            "generalAnswers": [],
+            "childSpecificAnswers": [],
+            "updatedAt": "2018-03-29T18:28:35.017017"
+        },
+        {
+            "id": 202,
+            "sessionId": 101,
+            "segmentNumber": 2,
+            "segmentType": "Arrow Project",
+            "generalAnswers": [],
+            "childSpecificAnswers": [],
+            "updatedAt": "2018-03-30T13:56:38.424746"
+        }
+    ],
+    "pagination": {
+        "currentPage": 1,
+        "pageSize": 10,
+        "totalPages": 1,
+        "totalCount": 2
+    }
 }
 ```
 
