@@ -249,5 +249,50 @@ Status: 200 OK
 ```json
 Status: 200 OK
 {
+    "id": 203,
+    "sessionId": 101,
+    "segmentNumber": 3,
+    "segmentType": "Arrow Project",
+    "generalAnswers": [
+        {
+            "id": 501,
+            "questionCode": "S.1.3.1",
+            "dataType": "Boolean",
+            "answer": false
+        },
+        {
+            "id": 502,
+            "questionCode": "S.1.3.2",
+            "dataType": "Boolean",
+            "answer": true
+        },
+        {
+            "id": 503,
+            "questionCode": "S.1.3.3",
+            "dataType": "Array",
+            "answer": [
+                "Google"
+            ]
+        }
+    ],
+    "childSpecificAnswers": [
+        {
+            "id": 601,
+            "arrowId": 51,
+            "questionCode": "A.1.4",
+            "isUsedForDigitalArrow": false,
+            "dataType": "String",
+            "answer": "updated text"
+        },
+        {
+            "id": 602,
+            "arrowId": 51,
+            "questionCode": "A.1.5",
+            "isUsedForDigitalArrow": false,
+            "dataType": "String",
+            "answer": "updated text"
+        }
+    ],
+    "updatedAt": "2018-04-05T15:46:56.153712"
 }
 ```
