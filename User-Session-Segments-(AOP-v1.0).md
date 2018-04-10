@@ -204,6 +204,43 @@ Status: 200 OK
 #### Request Body
 ```json
 {
+    "segmentNumber": 3,
+    "segmentType": "Arrow Project",
+    "generalAnswers": [
+        {
+            "id": 501,
+            "questionCode": "S.1.3.1",
+            "answer": false
+        },
+        {
+            "id": 502,
+            "questionCode": "S.1.3.2",
+            "answer": true
+        },
+        {
+            "id": 503,
+            "questionCode": "S.1.3.3",
+            "answer": [
+                "Google"
+            ]
+        }
+    ],
+    "childSpecificAnswers": [
+        {
+            "id": 601,
+            "arrowId": 51,
+            "questionCode": "A.1.4",
+            "isUsedForDigitalArrow": false,
+            "answer": "updated text"
+        },
+        {
+            "arrowId": 51,
+            "id": 602,
+            "questionCode": "A.1.5",
+            "isUsedForDigitalArrow": false,
+            "answer": "updated text"
+        }
+    ]
 }
 ```
 
