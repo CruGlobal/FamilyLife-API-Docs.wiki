@@ -1,7 +1,7 @@
 ## Fields
 Field | Type | Description
 ---- |:----:| -----------
-id | Integer | AOP user session Id (**Important** - sessionId and sessionNumber are not the same thing)
+id | Integer | AOP user session Id (**Important** - Id/sessionId and sessionNumber are not the same thing)
 userId | Integer | AOP user Id
 sessionNumber | Integer | AOP session number 
 
