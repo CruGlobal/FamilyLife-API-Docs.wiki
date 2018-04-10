@@ -200,7 +200,7 @@ Status: 200 OK
 ## Update User Session Segment
 ### Request
 `PUT /accounts/{userId}/sessions/{userSessionId}/segments/{userSessionSegmentId}`
-**Important** - this will completely replace user session segment resource, including all answers associated with this segment
+##### **Important** - this will completely replace user session segment resource, including all answers associated with this segment
 
 #### Request Body
 ```json
