@@ -1,4 +1,4 @@
-**The user sessions get pre-generated when a user account is create**
+**The user sessions get pre-generated when a user account is created.**
 ## Fields
 Field | Type | Description
 ---- |:----:| -----------
