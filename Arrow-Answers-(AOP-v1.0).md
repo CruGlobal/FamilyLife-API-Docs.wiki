@@ -23,6 +23,32 @@ page | Integer | Pagination page number
 ```json
 Status: 200 OK
 {
+    "data": [
+        {
+            "id": 1,
+            "arrowId": 1,
+            "questionCode": "A.1.1",
+            "isUsedForDigitalArrow": true,
+            "dataType": "String",
+            "answer": "Some answer",
+            "updatedAt": "2018-04-04T15:46:51.012297"
+        },
+        {
+            "id": 2,
+            "arrowId": 1,
+            "questionCode": "A.1.2",
+            "isUsedForDigitalArrow": true,
+            "dataType": "String",
+            "answer": "Some answer 2",
+            "updatedAt": "2018-04-04T15:46:51.012297"
+        }
+    ],
+    "pagination": {
+        "currentPage": 1,
+        "pageSize": 2,
+        "totalPages": 3,
+        "totalCount": 5
+    }
 }
 ```
 
@@ -34,5 +60,12 @@ Status: 200 OK
 ```json
 Status: 200 OK
 {
+    "id": 3,
+    "arrowId": 1,
+    "questionCode": "A.2.1",
+    "isUsedForDigitalArrow": true,
+    "dataType": "String",
+    "answer": "Some answer",
+    "updatedAt": "2018-03-30T14:16:17.525349"
 }
 ```
