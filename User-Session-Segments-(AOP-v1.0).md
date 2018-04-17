@@ -21,7 +21,11 @@ updatedAt | DateTime | Record last update date (UTC)
 
 ## Get User Session Segments
 ### Request
-`GET /accounts/{userId}/sessions/{userSessionId}/segments/`
+```
+GET /accounts/{userId}/sessions/{userSessionId}/segments/
+
+GET /accounts/{userId}/sessions/s-{sessionNumber}/segments/
+```
 #### Query Parameters
 Name | Type | Description
 ---- |:----:| -----------
@@ -64,7 +68,11 @@ Status: 200 OK
 
 ## Get User Session Segment
 ### Request
-`GET /accounts/{userId}/sessions/{userSessionId}/segments/{userSessionSegmentId}`
+```
+GET /accounts/{userId}/sessions/{userSessionId}/segments/{userSessionSegmentId}
+
+GET /accounts/{userId}/sessions/s-{sessionNumber}/segments/s-{sessionNumber}-{segmentNumber}
+```
 
 ### Response
 ```json
@@ -101,7 +109,11 @@ Status: 200 OK
 
 ## Create User Session Segment
 ### Request
-`POST /accounts/{userId}/sessions/{userSessionId}/segments/`
+```
+POST /accounts/{userId}/sessions/{userSessionId}/segments/
+
+POST /accounts/{userId}/sessions/s-{sessionNumber}/segments/
+```
 
 #### Request Body
 ```json
@@ -199,7 +211,11 @@ Status: 200 OK
 
 ## Update User Session Segment
 ### Request
-`PUT /accounts/{userId}/sessions/{userSessionId}/segments/{userSessionSegmentId}`
+```
+PUT /accounts/{userId}/sessions/{userSessionId}/segments/
+
+PUT /accounts/{userId}/sessions/s-{sessionNumber}/segments/s-{sessionNumber}-{segmentNumber}
+```
 ##### **Important** - this will completely replace user session segment resource, including all answers associated with this segment
 
 #### Request Body
