@@ -43,7 +43,11 @@ Status: 200 OK
 
 ## Get User Session
 ### Request
-`GET /accounts/{userId}/session/{userSessionId}`
+```
+GET /accounts/{userId}/session/{userSessionId}
+
+GET /accounts/{userId}/session/s-{sessionNumber}
+```
 
 ### Response
 ```json
