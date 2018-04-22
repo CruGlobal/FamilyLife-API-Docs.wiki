@@ -212,7 +212,7 @@ Status: 200 OK
 ## Update User Session Segment
 ### Request
 ```
-PUT /accounts/{userId}/sessions/{userSessionId}/segments/
+PUT /accounts/{userId}/sessions/{userSessionId}/segments/{userSessionSegmentId}
 
 PUT /accounts/{userId}/sessions/s-{sessionNumber}/segments/s-{sessionNumber}-{segmentNumber}
 ```
