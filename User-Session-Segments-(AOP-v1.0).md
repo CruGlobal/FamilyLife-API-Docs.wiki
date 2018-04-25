@@ -7,7 +7,7 @@ segmentNumber | Integer | Required field
 segmentType | Integer | Required field and valid values are: `Take Aim` and `Arrow Project`
 generalAnswers | Array | Array with general answers, should be set for Take Aim segment type
 &nbsp;&nbsp;&nbsp;&nbsp; *id* | Integer | Answer record Id
-&nbsp;&nbsp;&nbsp;&nbsp; *questionCode* | String | Required value, valid question code format:<br/> General take aim segment questions - `S.0.0.0`<br/> Arrow project segment questions - `A.0.0`<br/> *Refer to AOP Requirements document for actual numbering*
+&nbsp;&nbsp;&nbsp;&nbsp; *questionCode* | String | Required value, valid question code format:<br/> General take aim segment questions - `S.0.0.0`<br/> Arrow project segment questions - `A.0.0.0`<br/> *Refer to AOP Requirements document for actual numbering*
 &nbsp;&nbsp;&nbsp;&nbsp; *dataType* | String | Valid values are: `String`, `Boolean`, `Number`, `Array` and `Object`
 &nbsp;&nbsp;&nbsp;&nbsp; *answer* | Dymanic | Dynamic field that will accept valid String, Boolean, Number, JSON Array or JSON Object
 childSpecificAnswers | Array | Array with child specific answers, can be set for Arrow Project segment type
@@ -161,24 +161,24 @@ Status: 200 OK
 {
     "id": 203,
     "sessionId": 101,
-    "segmentNumber": 3,
+    "segmentNumber": 4,
     "segmentType": "Arrow Project",
     "generalAnswers": [
         {
             "id": 501,
-            "questionCode": "S.1.3.1",
+            "questionCode": "S.1.4.1",
             "dataType": "Boolean",
             "answer": true
         },
         {
             "id": 502,
-            "questionCode": "S.1.3.2",
+            "questionCode": "S.1.4.2",
             "dataType": "Boolean",
             "answer": false
         },
         {
             "id": 503,
-            "questionCode": "S.1.3.3",
+            "questionCode": "S.1.4.3",
             "dataType": "Array",
             "answer": [
                 "My parents",
@@ -191,7 +191,7 @@ Status: 200 OK
         {
             "id": 601,
             "arrowId": 51,
-            "questionCode": "A.1.4",
+            "questionCode": "A.1.4.4",
             "isUsedForDigitalArrow": false,
             "dataType": "String",
             "answer": "some text"
@@ -199,7 +199,7 @@ Status: 200 OK
         {
             "id": 602,
             "arrowId": 51,
-            "questionCode": "A.1.5",
+            "questionCode": "A.1.4.5",
             "isUsedForDigitalArrow": false,
             "dataType": "String",
             "answer": "some text"
@@ -221,22 +221,22 @@ PUT /accounts/{userId}/sessions/s-{sessionNumber}/segments/s-{sessionNumber}-{se
 #### Request Body
 ```json
 {
-    "segmentNumber": 3,
+    "segmentNumber": 4,
     "segmentType": "Arrow Project",
     "generalAnswers": [
         {
             "id": 501,
-            "questionCode": "S.1.3.1",
+            "questionCode": "S.1.4.1",
             "answer": false
         },
         {
             "id": 502,
-            "questionCode": "S.1.3.2",
+            "questionCode": "S.1.4.2",
             "answer": true
         },
         {
             "id": 503,
-            "questionCode": "S.1.3.3",
+            "questionCode": "S.1.4.3",
             "answer": [
                 "Google"
             ]
@@ -246,14 +246,14 @@ PUT /accounts/{userId}/sessions/s-{sessionNumber}/segments/s-{sessionNumber}-{se
         {
             "id": 601,
             "arrowId": 51,
-            "questionCode": "A.1.4",
+            "questionCode": "A.1.4.4",
             "isUsedForDigitalArrow": false,
             "answer": "updated text"
         },
         {
             "arrowId": 51,
             "id": 602,
-            "questionCode": "A.1.5",
+            "questionCode": "A.1.4.5",
             "isUsedForDigitalArrow": false,
             "answer": "updated text"
         }
@@ -267,24 +267,24 @@ Status: 200 OK
 {
     "id": 203,
     "sessionId": 101,
-    "segmentNumber": 3,
+    "segmentNumber": 4,
     "segmentType": "Arrow Project",
     "generalAnswers": [
         {
             "id": 501,
-            "questionCode": "S.1.3.1",
+            "questionCode": "A.1.4.1",
             "dataType": "Boolean",
             "answer": false
         },
         {
             "id": 502,
-            "questionCode": "S.1.3.2",
+            "questionCode": "A.1.4.2",
             "dataType": "Boolean",
             "answer": true
         },
         {
             "id": 503,
-            "questionCode": "S.1.3.3",
+            "questionCode": "A.1.4.3",
             "dataType": "Array",
             "answer": [
                 "Google"
@@ -295,7 +295,7 @@ Status: 200 OK
         {
             "id": 601,
             "arrowId": 51,
-            "questionCode": "A.1.4",
+            "questionCode": "A.1.4.4",
             "isUsedForDigitalArrow": false,
             "dataType": "String",
             "answer": "updated text"
@@ -303,7 +303,7 @@ Status: 200 OK
         {
             "id": 602,
             "arrowId": 51,
-            "questionCode": "A.1.5",
+            "questionCode": "A.1.4.5",
             "isUsedForDigitalArrow": false,
             "dataType": "String",
             "answer": "updated text"
