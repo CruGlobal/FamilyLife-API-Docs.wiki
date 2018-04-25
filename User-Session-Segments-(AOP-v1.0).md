@@ -118,19 +118,19 @@ POST /accounts/{userId}/sessions/s-{sessionNumber}/segments/
 #### Request Body
 ```json
 {
-    "segmentNumber": 3,
+    "segmentNumber": 4,
     "segmentType": "Arrow Project",
     "generalAnswers": [
         {
-            "questionCode": "S.1.3.1",
+            "questionCode": "S.1.4.1",
             "answer": true
         },
         {
-            "questionCode": "S.1.3.2",
+            "questionCode": "S.1.4.2",
             "answer": false
         },
         {
-            "questionCode": "S.1.3.3",
+            "questionCode": "S.1.4.3",
             "answer": [
                 "My parents",
                 "Books",
@@ -141,13 +141,13 @@ POST /accounts/{userId}/sessions/s-{sessionNumber}/segments/
     "childSpecificAnswers": [
         {
             "arrowId": 51,
-            "questionCode": "A.1.4",
+            "questionCode": "A.1.4.4",
             "isUsedForDigitalArrow": false,
             "answer": "some text"
         },
         {
             "arrowId": 51,
-            "questionCode": "A.1.5",
+            "questionCode": "A.1.4.5",
             "isUsedForDigitalArrow": false,
             "answer": "some text"
         }
