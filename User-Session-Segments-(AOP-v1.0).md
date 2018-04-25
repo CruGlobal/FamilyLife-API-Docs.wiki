@@ -122,15 +122,15 @@ POST /accounts/{userId}/sessions/s-{sessionNumber}/segments/
     "segmentType": "Arrow Project",
     "generalAnswers": [
         {
-            "questionCode": "S.1.4.1",
+            "questionCode": "A.1.4.1",
             "answer": true
         },
         {
-            "questionCode": "S.1.4.2",
+            "questionCode": "A.1.4.2",
             "answer": false
         },
         {
-            "questionCode": "S.1.4.3",
+            "questionCode": "A.1.4.3",
             "answer": [
                 "My parents",
                 "Books",
@@ -166,19 +166,19 @@ Status: 200 OK
     "generalAnswers": [
         {
             "id": 501,
-            "questionCode": "S.1.4.1",
+            "questionCode": "A.1.4.1",
             "dataType": "Boolean",
             "answer": true
         },
         {
             "id": 502,
-            "questionCode": "S.1.4.2",
+            "questionCode": "A.1.4.2",
             "dataType": "Boolean",
             "answer": false
         },
         {
             "id": 503,
-            "questionCode": "S.1.4.3",
+            "questionCode": "A.1.4.3",
             "dataType": "Array",
             "answer": [
                 "My parents",
@@ -226,17 +226,17 @@ PUT /accounts/{userId}/sessions/s-{sessionNumber}/segments/s-{sessionNumber}-{se
     "generalAnswers": [
         {
             "id": 501,
-            "questionCode": "S.1.4.1",
+            "questionCode": "A.1.4.1",
             "answer": false
         },
         {
             "id": 502,
-            "questionCode": "S.1.4.2",
+            "questionCode": "A.1.4.2",
             "answer": true
         },
         {
             "id": 503,
-            "questionCode": "S.1.4.3",
+            "questionCode": "A.1.4.3",
             "answer": [
                 "Google"
             ]
