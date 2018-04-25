@@ -51,7 +51,7 @@ Status: 200 OK
             "id": 202,
             "sessionId": 101,
             "segmentNumber": 2,
-            "segmentType": "Arrow Project",
+            "segmentType": "Take Aim",
             "generalAnswers": [],
             "childSpecificAnswers": [],
             "updatedAt": "2018-03-30T13:56:38.424746"
