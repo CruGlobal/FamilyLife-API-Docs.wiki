@@ -5,6 +5,7 @@ Field | Type | Description
 id | Integer | AOP user session Id (**Important** - Id/sessionId and sessionNumber are not the same thing)
 userId | Integer | AOP user Id
 sessionNumber | Integer | AOP session number 
+completedSegments | Integer | Number of segments saved by a user in a session
 
 ## Get User Sessions
 ### Request
