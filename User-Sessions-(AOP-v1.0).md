@@ -24,12 +24,14 @@ Status: 200 OK
         {
             "id": 191,
             "userId": 7,
-            "sessionNumber": 1
+            "sessionNumber": 1,
+            "completedSegments": 0
         },
         {
             "id": 192,
             "userId": 7,
-            "sessionNumber": 2
+            "sessionNumber": 2,
+            "completedSegments": 2
         }
     ],
     "pagination": {
@@ -55,6 +57,7 @@ Status: 200 OK
 {
     "id": 191,
     "userId": 7,
-    "sessionNumber": 1
+    "sessionNumber": 1,
+    "completedSegments": 0
 }
 ```
