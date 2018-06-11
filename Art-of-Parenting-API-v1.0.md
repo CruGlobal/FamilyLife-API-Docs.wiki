@@ -5,5 +5,5 @@
 #### [Arrows](Arrows-(AOP-v1.0))
 #### [Arrow Answers](Arrow-Answers-(AOP-v1.0))
 #### Base URLs
-<p>https://aop-api.familylife.com/v1/ (not available yet)<p> 
+<p>https://aop-api.familylife.com/v1/<p> 
 <p>https://aop-api-stage.familylife.com/v1/<p>
