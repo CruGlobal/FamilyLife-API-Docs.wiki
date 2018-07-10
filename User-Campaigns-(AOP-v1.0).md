@@ -20,7 +20,7 @@ Status: 200 OK
 }
 ```
 
-## Create Arrow
+## Create User Campaign
 ### Request
 `POST /accounts/{userId}/campaigns/`
 
