@@ -3,7 +3,7 @@ Client credentials (client_id and client_secret) can be requested from FamilyLif
 The access token is valid for 7 days and must be supplied with every request through an Authorization header `Authorization: Bearer generatedaccesstoken`.
 
 ### Request
-`POST https://forms-api.familylife.com/oauth2/token/`
+`POST https://forms-api.familylife.com/oauth2/token`
 #### Request Body
 ```
 grant_type=client_credentials&client_id=exampleclientid&client_secret=exampleclientsecret
