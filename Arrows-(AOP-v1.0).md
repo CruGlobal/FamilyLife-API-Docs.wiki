@@ -90,6 +90,40 @@ Status: 200 OK
 }
 ```
 
+## Create Arrow BATCH
+### Request
+`POST /accounts/{userId}/arrows/batch/`
+
+#### Request Body
+```json
+[
+	{
+    		"userId": {userId},
+    		"childName": "My son",
+    		"birthMonth": 12,
+    		"birthYear": 2014
+	},
+	{
+    		"userId": {userId},
+    		"childName": "My daughter
+    		"birthMonth": 8
+    		"birthYear": 2009
+	}
+]
+
+```
+
+### Response
+```json
+Status: 200 OK
+{
+    "batchOperationResult": 
+	{
+		"message": "Successfully upserted 2 child arrows."
+	}
+}
+```
+
 ## Update Arrow
 ### Request
 `PUT /accounts/{userId}/arrows/{arrowId}`
