@@ -105,9 +105,9 @@ Status: 200 OK
 	},
 	{
     		"userId": {userId},
-    		"childName": "My daughter
-    		"birthMonth": 8
-    		"birthYear": 2009
+    		"childName": "My daughter",
+    		"birthMonth": 8,
+    		"birthYear": 2009,
 	}
 ]
 
