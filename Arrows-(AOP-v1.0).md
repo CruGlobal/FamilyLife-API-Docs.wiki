@@ -90,7 +90,7 @@ Status: 200 OK
 }
 ```
 
-## Create Arrow BATCH
+## Create Arrows BATCH
 ### Request
 `POST /accounts/{userId}/arrows/batch/`
 
