@@ -50,7 +50,8 @@ emailSubscriptions | Object | object that contains email subscriptions associate
         "everThineHomeBlog": true,
         "global": true,
         "helpAndHope": true,
-        "momentsWithYou": true
+        "momentsWithYou": true,
+        "localMovements": true
     }
 }
 ```
@@ -87,7 +88,8 @@ Status: 201 Created
         "everThineHomeBlog": true,
         "global": true,
         "helpAndHope": true,
-        "momentsWithYou": true
+        "momentsWithYou": true,
+        "localMovements": true
     }
 }
 ```
